@@ -19,7 +19,9 @@
 <meta property="og:description" content="人名・会社名・病院名を送信前に自動でマスクする無料の Chrome 拡張機能。">
 <meta property="og:url" content="https://haru-37.github.io/ai-chat-masker-site/">
 <meta name="twitter:card" content="summary">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%233DD6C3' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z'/%3E%3Cpath d='M8 12h8'/%3E%3C/svg%3E">
+<link rel="icon" type="image/png" href="icon128.png">
+<link rel="apple-touch-icon" href="icon128.png">
+<meta property="og:image" content="https://haru-37.github.io/ai-chat-masker-site/icon128.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
@@ -36,7 +38,7 @@ a{color:#0B6E66}a:hover{color:#08524C}
 <header style="background: #121826; color: #FFFFFF">
 <nav style="max-width: 1120px; margin: 0 auto; padding: 20px 24px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
 <div style="display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 18px">
-<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3DD6C3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"></path><path d="M8 12h8"></path></svg>
+<img src="icon128.png" alt="" width="32" height="32" style="width: 32px; height: 32px; border-radius: 8px">
 AI Chat Masker
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 24px; font-size: 14px">
@@ -120,24 +122,53 @@ AI Chat Masker
 </section>
 
 <section id="how" style="max-width: 1120px; margin: 0 auto; padding: 48px 24px 96px">
-<h2 style="margin: 0 0 40px; font-size: 32px; font-weight: 900">しくみ</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px">
+<h2 style="margin: 0 0 12px; font-size: 32px; font-weight: 900">しくみ</h2>
+<p style="margin: 0 0 40px; color: #4A5568; font-size: 16px">入力から返答を読むまで、すべてあなたのブラウザの中で処理されます。</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 36px 28px">
 <div style="border-top: 3px solid #121826; padding-top: 20px">
 <div style="font-family: 'JetBrains Mono', monospace; color: #0B6E66; font-size: 14px">01</div>
 <h3 style="margin: 6px 0 8px; font-size: 19px">いつも通り入力</h3>
-<p style="margin: 0; color: #4A5568; font-size: 15px">AIチャットの入力欄に、普段どおり文章を書きます。</p>
+<p style="margin: 0; color: #4A5568; font-size: 15px">Claude・ChatGPT・Copilot の入力欄に、普段どおり文章を書きます。</p>
 </div>
 <div style="border-top: 3px solid #121826; padding-top: 20px">
 <div style="font-family: 'JetBrains Mono', monospace; color: #0B6E66; font-size: 14px">02</div>
-<h3 style="margin: 6px 0 8px; font-size: 19px">送信前に自動でマスク</h3>
-<p style="margin: 0; color: #4A5568; font-size: 15px">拡張機能がブラウザの中で固有名詞を見つけ、置き換えます。</p>
+<h3 style="margin: 6px 0 8px; font-size: 19px">ブラウザの中で検出</h3>
+<p style="margin: 0; color: #4A5568; font-size: 15px">人名・会社名・病院名を自動で見つけます。自動で拾えない名前は、辞書に登録しておけば確実にマスクされます。</p>
 </div>
 <div style="border-top: 3px solid #121826; padding-top: 20px">
 <div style="font-family: 'JetBrains Mono', monospace; color: #0B6E66; font-size: 14px">03</div>
-<h3 style="margin: 6px 0 8px; font-size: 19px">マスク済みの文章だけが届く</h3>
-<p style="margin: 0; color: #4A5568; font-size: 15px">AIのサービスには、名前を伏せた文章だけが送られます。</p>
+<h3 style="margin: 6px 0 8px; font-size: 19px">プレースホルダーに置き換え</h3>
+<p style="margin: 0; color: #4A5568; font-size: 15px">見つけた語を <span style="font-family: 'JetBrains Mono', monospace; background: #E3F6F3; color: #0B6E66; padding: 1px 6px; border-radius: 4px; font-size: 14px">[[PERSON-1]]</span> のような記号に置き換えます。送信前に入力欄でマスク結果を確認できます。</p>
+</div>
+<div style="border-top: 3px solid #121826; padding-top: 20px">
+<div style="font-family: 'JetBrains Mono', monospace; color: #0B6E66; font-size: 14px">04</div>
+<h3 style="margin: 6px 0 8px; font-size: 19px">マスク済みの文章だけを送信</h3>
+<p style="margin: 0; color: #4A5568; font-size: 15px">送信するのはあなた自身です。AIのサービスには、名前を伏せた文章だけが届きます。</p>
+</div>
+<div style="border-top: 3px solid #121826; padding-top: 20px">
+<div style="font-family: 'JetBrains Mono', monospace; color: #0B6E66; font-size: 14px">05</div>
+<h3 style="margin: 6px 0 8px; font-size: 19px">返答は元の名前で表示</h3>
+<p style="margin: 0; color: #4A5568; font-size: 15px">AIの返答に含まれる記号を、画面上で元の語に戻して表示します。🔒の丸から、実際に送った内容に切り替えて確認できます。</p>
+</div>
+<div style="border-top: 3px solid #121826; padding-top: 20px">
+<div style="font-family: 'JetBrains Mono', monospace; color: #0B6E66; font-size: 14px">06</div>
+<h3 style="margin: 6px 0 8px; font-size: 19px">復元コピーで持ち出す</h3>
+<p style="margin: 0; color: #4A5568; font-size: 15px">返答をほかの場所で使うときは「復元コピー」で、元の語に戻した文をクリップボードにコピーできます。</p>
 </div>
 </div>
+<div style="margin-top: 56px; display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start; background: #FFFFFF; border: 1px solid #E2E6EC; border-radius: 14px; padding: 32px">
+<div style="flex: 1 1 360px; min-width: 0">
+<h3 style="margin: 0 0 10px; font-size: 21px">同じ名前は、いつも同じ記号に</h3>
+<p style="margin: 0 0 12px; color: #4A5568; font-size: 15px">置き換えた語と記号の対応は「対応表」として端末内に保存されます。同じ人は会話をまたいでも同じ記号になるので、AIとのやりとりが途中で食い違いません。一度検出した会社名・病院名も記録され、次からは同じようにマスクされます。</p>
+<p style="margin: 0; color: #4A5568; font-size: 14px">対応表は設定画面の「対応表を削除」でいつでも消せます。共有のパソコンでは、使い終わったら削除してください。</p>
+</div>
+<div style="flex: 1 1 320px; min-width: 0">
+<div style="font-size: 12px; color: #4A5568; font-weight: 500; margin-bottom: 4px">対応表の例</div>
+<div style="display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-bottom: 1px solid #E2E6EC; font-size: 15px"><span>田中</span><span style="font-family: 'JetBrains Mono', monospace; background: #E3F6F3; color: #0B6E66; padding: 1px 6px; border-radius: 4px; font-size: 14px">[[PERSON-1]]</span></div>
+<div style="display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-bottom: 1px solid #E2E6EC; font-size: 15px"><span>佐藤</span><span style="font-family: 'JetBrains Mono', monospace; background: #E3F6F3; color: #0B6E66; padding: 1px 6px; border-radius: 4px; font-size: 14px">[[PERSON-2]]</span></div>
+</div>
+</div>
+<p style="margin: 24px 0 0; color: #4A5568; font-size: 14px">自動検出で見つからず辞書にもない名前、表記ゆれ、添付ファイルや画像などは、マスクされない場合があります。詳しくは<a href="#privacy">免責事項</a>をご覧ください。</p>
 </section>
 
 <section id="privacy" style="background: #FFFFFF; border-top: 1px solid #E2E6EC">
