@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LJZH6VCTMK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-LJZH6VCTMK');
+</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Chat Masker｜AIに送る前に、名前を隠す</title>
+<meta name="description" content="Claude・ChatGPT・Copilot に入力した文章から、人名・会社名・病院名を送信前に自動でマスクする無料の Chrome 拡張機能。処理はすべてブラウザ内で完結します。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AI Chat Masker｜AIに送る前に、名前を隠す">
+<meta property="og:description" content="人名・会社名・病院名を送信前に自動でマスクする無料の Chrome 拡張機能。">
+<meta property="og:url" content="https://haru-37.github.io/ai-chat-masker-site/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%233DD6C3' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z'/%3E%3Cpath d='M8 12h8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F6F7F9}
+html{scroll-behavior:smooth}
+a{color:#0B6E66}a:hover{color:#08524C}
+@media (max-width:600px){h1{font-size:36px!important}}
+</style>
+</head>
+<body>
+<div style="font-family: 'Noto Sans JP', system-ui, sans-serif; color: #121826; background: #F6F7F9; line-height: 1.7">
+
+<header style="background: #121826; color: #FFFFFF">
+<nav style="max-width: 1120px; margin: 0 auto; padding: 20px 24px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+<div style="display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 18px">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3DD6C3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"></path><path d="M8 12h8"></path></svg>
+AI Chat Masker
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px; font-size: 14px">
+<a href="#features" style="color: #C9D1DC; text-decoration: none">機能</a>
+<a href="#how" style="color: #C9D1DC; text-decoration: none">しくみ</a>
+<a href="#privacy" style="color: #C9D1DC; text-decoration: none">プライバシーポリシー・免責事項</a>
+</div>
+</nav>
+
+<section style="max-width: 1120px; margin: 0 auto; padding: 72px 24px 96px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<div style="flex: 1 1 440px; min-width: 0">
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px">
+<span style="border: 1px solid #3A4456; border-radius: 999px; padding: 4px 14px; font-size: 13px; color: #C9D1DC">無料</span>
+<span style="border: 1px solid #3A4456; border-radius: 999px; padding: 4px 14px; font-size: 13px; color: #C9D1DC">機能制限なし</span>
+<span style="border: 1px solid #3A4456; border-radius: 999px; padding: 4px 14px; font-size: 13px; color: #C9D1DC">ブラウザ内で処理</span>
+</div>
+<h1 style="margin: 0 0 20px; font-size: 48px; line-height: 1.3; font-weight: 900; letter-spacing: 0.01em">AIに送る前に、<br>名前を隠す。</h1>
+<p style="margin: 0 0 32px; font-size: 18px; color: #C9D1DC; max-width: 520px">Claude・ChatGPT・Copilot に入力した文章から、人名・会社名・病院名を送信前に自動でマスクする Chrome 拡張機能です。マスク処理はすべてあなたのブラウザの中で行われます。</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="https://chromewebstore.google.com/detail/ai-chat-masker/aibbicgmbbjdanklfhnljgfeljfocdmg" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 28px; border-radius: 10px; background: #3DD6C3; color: #121826; font-weight: 700; text-decoration: none">Chrome ウェブストアで追加</a>
+<a href="#how" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 10px; border: 1px solid #3A4456; color: #FFFFFF; text-decoration: none">しくみを見る</a>
+</div>
+</div>
+
+<div style="flex: 1 1 420px; min-width: 0; background: #1C2433; border: 1px solid #2C3546; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 16px">
+<div style="font-size: 12px; color: #9AA5B5; font-weight: 500">入力した文章</div>
+<div style="background: #121826; border-radius: 10px; padding: 16px; font-size: 15px; color: #E6EAF0">田中さんと佐藤さんに、来週の打ち合わせ資料を共有する文面を考えて。</div>
+<div style="display: flex; align-items: center; gap: 8px; color: #3DD6C3; font-size: 13px; font-weight: 700">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M6 13l6 6 6-6"></path></svg>
+送信前にマスク
+</div>
+<div style="font-size: 12px; color: #9AA5B5; font-weight: 500">AIに届く文章</div>
+<div style="background: #121826; border-radius: 10px; padding: 16px; font-size: 15px; color: #E6EAF0"><span style="font-family: 'JetBrains Mono', monospace; background: #0E3B39; color: #7FE3D6; padding: 1px 6px; border-radius: 4px">[[PERSON-1]]</span>さんと<span style="font-family: 'JetBrains Mono', monospace; background: #0E3B39; color: #7FE3D6; padding: 1px 6px; border-radius: 4px">[[PERSON-2]]</span>さんに、来週の打ち合わせ資料を共有する文面を考えて。</div>
+</div>
+</section>
+</header>
+
+<main>
+<section id="features" style="max-width: 1120px; margin: 0 auto; padding: 96px 24px 48px">
+<h2 style="margin: 0 0 12px; font-size: 32px; font-weight: 900">全部の機能が、最初から無料で使えます</h2>
+<p style="margin: 0 0 40px; color: #4A5568; font-size: 16px">有料プランも機能制限もありません。</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px">
+
+<div style="background: #FFFFFF; border: 1px solid #E2E6EC; border-radius: 14px; padding: 28px">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0B6E66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"></path></svg>
+<h3 style="margin: 14px 0 8px; font-size: 19px">人名・会社名・病院名を検出</h3>
+<p style="margin: 0; color: #4A5568; font-size: 15px">自動で見つけて送信前に置き換えます。拾えない名前は辞書に登録できます。</p>
+</div>
+
+<div style="background: #FFFFFF; border: 1px solid #E2E6EC; border-radius: 14px; padding: 28px">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0B6E66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"></rect><path d="M8 21h8"></path><path d="M12 18v3"></path></svg>
+<h3 style="margin: 14px 0 8px; font-size: 19px">Claude・ChatGPT・Copilot に対応</h3>
+<p style="margin: 0; color: #4A5568; font-size: 15px">よく使うAIチャットの入力欄で、そのまま動きます。</p>
+</div>
+
+<div style="background: #FFFFFF; border: 1px solid #E2E6EC; border-radius: 14px; padding: 28px">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0B6E66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg>
+<h3 style="margin: 14px 0 8px; font-size: 19px">処理はブラウザの中だけ</h3>
+<p style="margin: 0; color: #4A5568; font-size: 15px">検出とマスクは手元で完結。文章を外部のサーバーに送りません。</p>
+</div>
+
+<div style="background: #FFFFFF; border: 1px solid #E2E6EC; border-radius: 14px; padding: 28px">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0B6E66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h10"></path><path d="M18 6h2"></path><circle cx="16" cy="6" r="2"></circle><path d="M4 18h4"></path><path d="M12 18h8"></path><circle cx="10" cy="18" r="2"></circle></svg>
+<h3 style="margin: 14px 0 8px; font-size: 19px">検出の種類ごとにON/OFF</h3>
+<p style="margin: 0; color: #4A5568; font-size: 15px">人名だけ、会社名だけなど、隠したいものを選べます。</p>
+</div>
+
+<div style="background: #FFFFFF; border: 1px solid #E2E6EC; border-radius: 14px; padding: 28px">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0B6E66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"></path></svg>
+<h3 style="margin: 14px 0 8px; font-size: 19px">返答は元の名前で読める</h3>
+<p style="margin: 0; color: #4A5568; font-size: 15px">AIの返答は元の語に戻して表示。🔒の丸から、実際に送った内容にも切り替えられます。</p>
+</div>
+
+<div style="background: #FFFFFF; border: 1px solid #E2E6EC; border-radius: 14px; padding: 28px">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0B6E66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg>
+<h3 style="margin: 14px 0 8px; font-size: 19px">復元コピー</h3>
+<p style="margin: 0; color: #4A5568; font-size: 15px">プレースホルダーを元の語に戻した文を、ボタンひとつでコピーできます。</p>
+</div>
+
+</div>
+</section>
+
+<section id="how" style="max-width: 1120px; margin: 0 auto; padding: 48px 24px 96px">
+<h2 style="margin: 0 0 40px; font-size: 32px; font-weight: 900">しくみ</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px">
+<div style="border-top: 3px solid #121826; padding-top: 20px">
+<div style="font-family: 'JetBrains Mono', monospace; color: #0B6E66; font-size: 14px">01</div>
+<h3 style="margin: 6px 0 8px; font-size: 19px">いつも通り入力</h3>
+<p style="margin: 0; color: #4A5568; font-size: 15px">AIチャットの入力欄に、普段どおり文章を書きます。</p>
+</div>
+<div style="border-top: 3px solid #121826; padding-top: 20px">
+<div style="font-family: 'JetBrains Mono', monospace; color: #0B6E66; font-size: 14px">02</div>
+<h3 style="margin: 6px 0 8px; font-size: 19px">送信前に自動でマスク</h3>
+<p style="margin: 0; color: #4A5568; font-size: 15px">拡張機能がブラウザの中で固有名詞を見つけ、置き換えます。</p>
+</div>
+<div style="border-top: 3px solid #121826; padding-top: 20px">
+<div style="font-family: 'JetBrains Mono', monospace; color: #0B6E66; font-size: 14px">03</div>
+<h3 style="margin: 6px 0 8px; font-size: 19px">マスク済みの文章だけが届く</h3>
+<p style="margin: 0; color: #4A5568; font-size: 15px">AIのサービスには、名前を伏せた文章だけが送られます。</p>
+</div>
+</div>
+</section>
+
+<section id="privacy" style="background: #FFFFFF; border-top: 1px solid #E2E6EC">
+<div style="max-width: 760px; margin: 0 auto; padding: 80px 24px">
+<h2 style="margin: 0 0 8px; font-size: 28px; font-weight: 900">プライバシーポリシー</h2>
+<p style="margin: 0 0 28px; color: #4A5568; font-size: 14px">最終更新日: 2026-12-05</p>
+<p style="margin: 0 0 20px; font-size: 15px; color: #2D3748">AI Chat Masker（以下「本拡張機能」）は、すべての処理をお使いのブラウザ内で行い、開発者や第三者へデータを送信しません。</p>
+<h3 style="margin: 0 0 6px; font-size: 17px">端末内に保存するもの</h3>
+<p style="margin: 0 0 20px; font-size: 15px; color: #2D3748">ユーザーが登録した辞書、プレースホルダー（例: [[PERSON-1]]）と元の語の対応表（一度検出した会社名・医療機関名を、次から同じようにマスクするための記録を含む）、設定、画面に出す状態表示（🔒の丸）のサイトごとの位置。すべて chrome.storage.local に保存されます。</p>
+<h3 style="margin: 0 0 6px; font-size: 17px">保存しないもの</h3>
+<p style="margin: 0 0 20px; font-size: 15px; color: #2D3748">入力欄のテキストは、マスク処理のために読み取るだけで、保存も記録もしません。</p>
+<h3 style="margin: 0 0 6px; font-size: 17px">クリップボード</h3>
+<p style="margin: 0 0 20px; font-size: 15px; color: #2D3748">「復元コピー」ボタンなど、ユーザーがコピー操作をしたときに限り、プレースホルダーを元の語に戻した文をクリップボードに書き込みます。クリップボードの内容を読み取ることはありません。</p>
+<h3 style="margin: 0 0 6px; font-size: 17px">行わないこと</h3>
+<p style="margin: 0 0 20px; font-size: 15px; color: #2D3748">アクセス解析、広告、トラッキング、リモートコードの利用、データの販売・共有は一切行いません。情報の利用は、Chrome ウェブストアのユーザーデータポリシー（限定的な使用の要件を含む）に準拠します。</p>
+<h3 style="margin: 0 0 6px; font-size: 17px">権限の目的</h3>
+<p style="margin: 0 0 20px; font-size: 15px; color: #2D3748">storage は辞書・対応表・設定の保存のため。claude.ai / chatgpt.com / chat.openai.com / copilot.com / copilot.microsoft.com / m365.cloud.microsoft / copilot.cloud.microsoft へのアクセスは、入力欄の置換と返答の復元表示のためです。これ以外のサイトでは動作しません。</p>
+<h3 style="margin: 0 0 6px; font-size: 17px">メッセージの送信</h3>
+<p style="margin: 0 0 20px; font-size: 15px; color: #2D3748">マスク後の文は、ユーザー自身が Claude、ChatGPT、Copilot に送信します。その後の取り扱いは、各サービスの規約・プライバシーポリシーに従います。</p>
+<h3 style="margin: 0 0 6px; font-size: 17px">平文での保存</h3>
+<p style="margin: 0 0 20px; font-size: 15px; color: #2D3748">対応表には元の語が平文で保存されます。共有のパソコンでは、使用後に削除してください。</p>
+<h3 style="margin: 0 0 6px; font-size: 17px">データの削除</h3>
+<p style="margin: 0 0 20px; font-size: 15px; color: #2D3748">設定画面の「対応表を削除」、または拡張機能のアンインストールで、保存されたデータをすべて削除できます。</p>
+<h3 style="margin: 0 0 6px; font-size: 17px">この紹介サイトのアクセス解析</h3>
+<p style="margin: 0 0 20px; font-size: 15px; color: #2D3748">この紹介サイト（本ページ）では、閲覧状況を把握するために Google アナリティクスを使用しています。Google アナリティクスは Cookie を使用してデータを収集しますが、個人を特定する情報は含みません。データの取り扱いは <a href="https://policies.google.com/technologies/partner-sites?hl=ja">Google のポリシー</a>をご覧ください。収集を無効にしたい場合は <a href="https://tools.google.com/dlpage/gaoptout?hl=ja">Google アナリティクス オプトアウト アドオン</a>をご利用ください。上記「行わないこと」のとおり、本拡張機能そのものはアクセス解析を行いません。</p>
+<h3 style="margin: 0 0 6px; font-size: 17px">改定</h3>
+<p style="margin: 0 0 20px; font-size: 15px; color: #2D3748">本ポリシーを改定する場合は、このページに掲載し、最終更新日を改めます。</p>
+<h3 style="margin: 0 0 6px; font-size: 17px">お問い合わせ</h3>
+<p style="margin: 0 0 20px; font-size: 15px; color: #2D3748">haruki.t37037+dev@gmail.com</p>
+<h2 style="margin: 48px 0 8px; font-size: 28px; font-weight: 900">免責事項</h2>
+<p style="margin: 0 0 20px; font-size: 15px; color: #2D3748">本拡張機能は、無償で提供する「できる範囲で」の補助ツールです。機密情報が送信されないことを保証するものではありません。</p>
+<h3 style="margin: 0 0 6px; font-size: 17px">保護は保証されません</h3>
+<p style="margin: 0 0 20px; font-size: 15px; color: #2D3748">自動検出で見つけられず辞書にもない名前・組織名、表記ゆれ、添付ファイル、画像、音声入力、文脈から個人が推測できる情報などは、マスクされない場合があります。</p>
+<h3 style="margin: 0 0 6px; font-size: 17px">画面の表示と送信内容は異なります</h3>
+<p style="margin: 0 0 20px; font-size: 15px; color: #2D3748">チャットを読みやすくするため、返答と自分のメッセージは元の語に戻して表示します。AIが実際に受け取った文には [[PERSON-1]] のようなプレースホルダーが入っています。送信前に、入力欄のマスク結果を確認してください。実際に送った内容は、🔒の丸から表示を「送信内容」に切り替えると確認できます。</p>
+<h3 style="margin: 0 0 6px; font-size: 17px">利用者の責任</h3>
+<p style="margin: 0 0 20px; font-size: 15px; color: #2D3748">何を送信するかはユーザー自身が判断してください。所属組織の規程や適用される法令に従ってください。</p>
+<h3 style="margin: 0 0 6px; font-size: 17px">非公式</h3>
+<p style="margin: 0 0 20px; font-size: 15px; color: #2D3748">本拡張機能は独立したツールであり、Anthropic、OpenAI、Microsoft とは提携・承認・後援の関係にありません。各社の名称は、対応していることを示す目的でのみ使用しています。各サービスの仕様変更により、動作しなくなる場合があります。</p>
+<h3 style="margin: 0 0 6px; font-size: 17px">無保証</h3>
+<p style="margin: 0 0 20px; font-size: 15px; color: #2D3748">本拡張機能は「現状有姿」で提供され、いかなる保証もありません。</p>
+<h3 style="margin: 0 0 6px; font-size: 17px">責任の制限</h3>
+<p style="margin: 0 0 20px; font-size: 15px; color: #2D3748">法令で認められる範囲で、開発者は、本拡張機能の使用または使用不能により生じた損害（情報漏えいを含む）について、故意または重過失がある場合を除き、責任を負いません。</p>
+<h3 style="margin: 0 0 6px; font-size: 17px">準拠法</h3>
+<p style="margin: 0 0 20px; font-size: 15px; color: #2D3748">日本法とします。</p>
+</div>
+</section>
+</main>
+
+<footer style="background: #121826; color: #9AA5B5; font-size: 13px">
+<div style="max-width: 1120px; margin: 0 auto; padding: 28px 24px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between">
+<span>© 2026 haru</span>
+<span>Claude、ChatGPT、Copilot は各社の商標です。本拡張機能は各社とは無関係です。</span>
+</div>
+</footer>
+
+</div>
+</body>
+</html>
